@@ -9,10 +9,10 @@ class Shape:
         self.boundary = None
         Shape.__count += 1
 
-    def getArea(self, length):
+    def getArea(self):
         return 0
 
-    def getBoundary(self, length):
+    def getBoundary(self):
         return 0
 
     @classmethod
@@ -27,16 +27,17 @@ class Shape:
 class Square(Shape):
     __countSquare = 0
 
-    def __init__(self):
+    def __init__(self,length):
         super().__init__()
+        self.length=length
+        self.area = length * length
+        self.boundary = 4 * length
         Square.__countSquare += 1
 
-    def getArea(self, length):
-        self.area = length * length
+    def getArea(self):
         return self.area
 
-    def getBoundary(self, length):
-        self.boundary = 4 * length
+    def getBoundary(self):
         return self.boundary
 
     @classmethod
@@ -47,16 +48,17 @@ class Square(Shape):
 class Triangle(Shape):
     __countTriangle = 0
 
-    def __init__(self):
+    def __init__(self,length):
         super().__init__()
+        self.area = 0.5 * length * length
+        self.length=length
+        self.boundary = (2 * length) + math.sqrt(2 * length * length)
         Triangle.__countTriangle += 1
 
-    def getArea(self, length):
-        self.area = 0.5 * length * length
+    def getArea(self):
         return self.area
 
-    def getBoundary(self, length):
-        self.boundary = (2 * length) + math.sqrt(2 * length * length)
+    def getBoundary(self):
         return self.boundary
 
     @classmethod
@@ -67,16 +69,16 @@ class Triangle(Shape):
 class Circle(Shape):
     __countCircle = 0
 
-    def __init__(self):
+    def __init__(self,length):
         super().__init__()
+        self.area = length * length * math.pi
+        self.boundary = 2 * length * math.pi
         Circle.__countCircle += 1
 
-    def getArea(self, length):
-        self.area = length * length * math.pi
+    def getArea(self):
         return self.area
 
-    def getBoundary(self, length):
-        self.boundary = 2 * length * math.pi
+    def getBoundary(self):
         return self.boundary
 
     @classmethod

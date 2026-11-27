@@ -1,0 +1,1 @@
+  square1 = Square()

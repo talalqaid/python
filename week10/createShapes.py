@@ -11,22 +11,22 @@ def main():
         dimension = float(input("Enter dimension: "))
 
         if userChoice == 1:
-            s1 = Square()
+            s1 = Square(dimension)
             print("You choose Square")
-            print("The area of the square is", s1.getArea(dimension))
-            print("The boundary of the square is", s1.getBoundary(dimension))
+            print("The area of the square is", s1.getArea())
+            print("The boundary of the square is", s1.getBoundary())
 
         elif userChoice == 2:
-            s1 = Triangle()
+            s1 = Triangle(dimension)
             print("You choose Triangle")
-            print("The area of the triangle is", s1.getArea(dimension))
-            print("The boundary of the triangle is", s1.getBoundary(dimension))
+            print("The area of the triangle is", s1.getArea())
+            print("The boundary of the triangle is", s1.getBoundary())
 
         else:
-            s1 = Circle()
+            s1 = Circle(dimension)
             print("You choose Circle")
-            print("The area of the circle is", s1.getArea(dimension))
-            print("The boundary of the circle is", s1.getBoundary(dimension))
+            print("The area of the circle is", s1.getArea())
+            print("The boundary of the circle is", s1.getBoundary())
 
         choice = input("Do you want to go again? ('y' for yes): ")
 
