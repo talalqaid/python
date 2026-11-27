@@ -2,8 +2,8 @@ from Shapes import *
 
 
 def main():
-    dimension = float(input("Enter dimension: "))
-    square1 = Square(dimension)
+    length = float(input("Enter length: "))
+    square1 = Square(length)
     square1.printDetails()
 
     print("The area of the square is", square1.getArea())

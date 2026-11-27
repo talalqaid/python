@@ -8,22 +8,26 @@ def main():
 
         print("Enter 1 for Square, 2 for Triangle, 3 for Circle:")
         userChoice = int(input("Enter choice: "))
-        dimension = float(input("Enter dimension: "))
 
         if userChoice == 1:
-            s1 = Square(dimension)
+            length = float(input("Enter length: "))
+            s1 = Square(length)
             print("You choose Square")
             print("The area of the square is", s1.getArea())
             print("The boundary of the square is", s1.getBoundary())
 
         elif userChoice == 2:
-            s1 = Triangle(dimension)
+            side1 = float(input("Enter first side: "))
+            side2 = float(input("Enter second side: "))
+            side3 = float(input("Enter third side: "))            
+            s1 = Triangle(side1,side2,side3)
             print("You choose Triangle")
             print("The area of the triangle is", s1.getArea())
             print("The boundary of the triangle is", s1.getBoundary())
 
         else:
-            s1 = Circle(dimension)
+            radius = float(input("Enter radius: "))
+            s1 = Circle(radius)
             print("You choose Circle")
             print("The area of the circle is", s1.getArea())
             print("The boundary of the circle is", s1.getBoundary())

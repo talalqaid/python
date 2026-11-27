@@ -48,11 +48,14 @@ class Square(Shape):
 class Triangle(Shape):
     __countTriangle = 0
 
-    def __init__(self,length):
+    def __init__(self,side1,side2,side3):
         super().__init__()
-        self.area = 0.5 * length * length
-        self.length=length
-        self.boundary = (2 * length) + math.sqrt(2 * length * length)
+        s=side1+side2+side3
+        self.area = math.sqrt(s*(s-side1)*(s-side2)*(s-side3))
+        self.side1=side1
+        self.side2=side2
+        self.side3=side3
+        self.boundary =s
         Triangle.__countTriangle += 1
 
     def getArea(self):

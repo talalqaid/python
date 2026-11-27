@@ -2,8 +2,8 @@ from Shapes import *
 
 
 def main():
-    dimension = float(input("Enter dimension: "))
-    circle1 = Circle(dimension)
+    radius = float(input("Enter radius: "))
+    circle1 = Circle(radius)
 
     print("The area of the square is", circle1.getArea())
     print("The boundary of the square is", circle1.getBoundary())
