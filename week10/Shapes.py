@@ -72,10 +72,11 @@ class Triangle(Shape):
 class Circle(Shape):
     __countCircle = 0
 
-    def __init__(self,length):
+    def __init__(self,radius):
         super().__init__()
-        self.area = length * length * math.pi
-        self.boundary = 2 * length * math.pi
+        self.radius=radius
+        self.area = radius * radius * math.pi
+        self.boundary = 2 * radius * math.pi
         Circle.__countCircle += 1
 
     def getArea(self):
