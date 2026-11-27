@@ -12,6 +12,9 @@ class Circle:
 
 
 if __name__ == '__main__':
-    circle = Circle(4)
-    print('Area:', circle.area())
-    print('Circumference:', circle.circumference())
+    circle1 = Circle(4)
+    print(f"Area:{circle1.area():.2f}")
+    print(f"Circumference:{circle1.circumference():.2f}")
+    circle2 = Circle(5)
+    print(f"Area:{circle2.area():.2f}")
+    print(f"Circumference:{circle2.circumference():.2f}")
