@@ -1,5 +1,5 @@
 def main():
-    sentence = input("Please enter in a sentence ")
+    sentence = input("Please enter in a sentence:")
     newSentence = ""
 
     for char in sentence:

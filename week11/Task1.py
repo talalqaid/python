@@ -7,8 +7,8 @@ from bs4 import BeautifulSoup
 
 def main():
     getWords(scrapeWeb())
-   # totalWords()
-   # commonWords()
+    #totalWords()
+    #commonWords()
     countLetters()
 
 
