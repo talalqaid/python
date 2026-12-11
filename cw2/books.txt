@@ -1,0 +1,4 @@
+The Great Gatsby,F. Scott Fitzgerald,Charles Scribner's Sons,218,10.99
+1984,George Orwell,Secker & Warburg,328,8.99
+To Kill a Mockingbird,Harper Lee,J.B. Lippincott & Co.,281,7.99
+Pride and Prejudice,Jane Austen,T. Egerton,279,9.50

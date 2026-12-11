@@ -7,8 +7,8 @@ from bs4 import BeautifulSoup
 
 def main():
     getWords(scrapeWeb())
-   # totalWords()
-   # commonWords()
+    #totalWords()
+    #commonWords()
     countLetters()
 
 
@@ -46,8 +46,8 @@ def getWords(soup):
     f = open("text_file.txt", "w")
 
     for data in soup.find_all("p"):
-        allText = data.get_text()
-        f.writelines(allText)
+        allText = data.get_text(separator=" ", strip=True)
+        f.write(allText + "\n")
     f.close()
 
 
